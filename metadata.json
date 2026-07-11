@@ -1,0 +1,6 @@
+{
+  "name": "MonsoonAI",
+  "description": "Premium PWA for Monsoon Preparedness & Citizen Assistance, featuring disaster planning, incident reporting, shelter location tracking, and real-time emergency coordination.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

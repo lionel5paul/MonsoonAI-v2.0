@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Brand Palette Colors */
+  --color-primary-light: #1a73e8; /* Google Blue */
+  --color-primary-dark: #8ab4f8;
+  --color-secondary-light: #1e8e3e; /* Google Green */
+  --color-secondary-dark: #81c995;
+  --color-warn-light: #f9ab00; /* Google Yellow */
+  --color-warn-dark: #fdd663;
+  --color-danger-light: #d93025; /* Google Red */
+  --color-danger-dark: #f28b82;
+  --color-success-light: #1e8e3e; /* Google Green */
+  --color-success-dark: #81c995;
+
+  /* High Density Theme Mappings */
+  --color-slate-50: #f8f9fa;
+  --color-slate-100: #f1f3f4;
+  --color-slate-200: #dadce0;
+  --color-slate-800: #202124;
+  --color-slate-900: #303134;
+  --color-slate-950: #1f2023;
+
+  /* Slow radar spinner timing */
+  --animate-spin-slow: spin 8s linear infinite;
+}
+
+@layer base {
+  html, body {
+    @apply font-sans text-[#202124] dark:text-[#E8EAED] bg-[#F8F9FA] dark:bg-[#1F2023] transition-colors duration-200 antialiased;
+  }
+  
+  /* Support mobile notch areas */
+  .pb-safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
+
